@@ -43,15 +43,15 @@ Choose either **MSCoreManager** (recommended) or **Manual UE4SS Installation** b
      ```
 2. **Install Elvenide's Multiplayer QoL**:
    - Download **$(System.Collections.Hashtable.ZipBase)-v<version>.zip** from [github.com/Elvenide/MainSequenceMultiplayerQoL/releases](https://github.com/Elvenide/MainSequenceMultiplayerQoL/releases).
-   - Open the zip, navigate into its `Mods\` folder, and copy the `MainSequenceMultiplayerQoL` folder into:
+   - Open the zip, navigate into its `Mods\` folder, and copy the `ElvenidesMultiplayerQoL` folder into:
      ```
-     Main Sequence\Windows\MainSequence\Binaries\Win64\ue4ss\Mods\MainSequenceMultiplayerQoL\
+     Main Sequence\Windows\MainSequence\Binaries\Win64\ue4ss\Mods\ElvenidesMultiplayerQoL\
      ```
-     *(You can safely leave `mscore.mod` inside `MainSequenceMultiplayerQoL\`—UE4SS ignores it.)*
-   - Ensure `MainSequenceMultiplayerQoL\enabled.txt` exists (an empty file is fine).
-   - Open `ue4ss\Mods\mods.txt` and add `MainSequenceMultiplayerQoL : 1` **above** `Keybinds : 1`:
+     *(You can safely leave `mscore.mod` inside `ElvenidesMultiplayerQoL\`—UE4SS ignores it.)*
+   - Ensure `ElvenidesMultiplayerQoL\enabled.txt` exists (an empty file is fine).
+   - Open `ue4ss\Mods\mods.txt` and add `ElvenidesMultiplayerQoL : 1` **above** `Keybinds : 1`:
      ```ini
-     MainSequenceMultiplayerQoL : 1
+     ElvenidesMultiplayerQoL : 1
 
      ; Built-in keybinds, do not move up!
      Keybinds : 1
@@ -61,5 +61,5 @@ Choose either **MSCoreManager** (recommended) or **Manual UE4SS Installation** b
 
 ## Uninstalling
 
-- Remove or rename `MainSequenceMultiplayerQoL\enabled.txt` (or delete the `MainSequenceMultiplayerQoL` folder and remove `MainSequenceMultiplayerQoL : 1` from `mods.txt`).
+- Remove or rename `ElvenidesMultiplayerQoL\enabled.txt` (or delete the `ElvenidesMultiplayerQoL` folder and remove `ElvenidesMultiplayerQoL : 1` from `mods.txt`).
 - Your saves remain completely intact with no missing-mod dependencies.
