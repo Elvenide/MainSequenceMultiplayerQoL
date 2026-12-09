@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="Elvenide's Multiplayer QoL" width="128" height="128" />
+</p>
+
 # Elvenide's Multiplayer QoL
 
 **Elvenide's Multiplayer QoL** is a multiplayer HUD mod for **Main Sequence** adding native player join/leave alerts and floating 3D overhead player nametags, built with UE4SS Lua.
